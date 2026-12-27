@@ -1,0 +1,55 @@
+.d360-settings-admin .d360-section-header {
+    margin-top: var(--d360-space-8);
+}
+
+.d360-settings-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.d360-settings-status-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.d360-settings-actions {
+    margin-bottom: var(--d360-space-8);
+}
+
+.d360-settings-form {
+    margin: 0;
+}
+
+.d360-setting-toggle {
+    display: flex;
+    gap: var(--d360-space-3);
+    align-items: flex-start;
+    cursor: pointer;
+}
+
+.d360-setting-toggle input {
+    margin-top: 3px;
+}
+
+.d360-setting-toggle strong,
+.d360-setting-toggle small {
+    display: block;
+}
+
+.d360-setting-toggle small {
+    margin-top: 5px;
+    color: var(--d360-color-muted);
+    line-height: 1.5;
+}
+
+@media (max-width: 1100px) {
+    .d360-settings-grid,
+    .d360-settings-status-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .d360-settings-grid,
+    .d360-settings-status-grid {
+        grid-template-columns: 1fr;
+    }
+}

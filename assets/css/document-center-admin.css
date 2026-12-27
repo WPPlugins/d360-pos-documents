@@ -1,0 +1,300 @@
+.d360-document-center-admin .d360-action-toolbar {
+    display: grid;
+    grid-template-columns: minmax(220px, 2fr) repeat(4, minmax(140px, 1fr)) auto;
+    gap: 14px;
+    align-items: end;
+    padding: 18px;
+}
+
+.d360-document-center-admin .d360-action-toolbar__actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.d360-loading-state {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 110px;
+    color: var(--d360-color-muted);
+}
+
+.d360-loading-state .spinner {
+    float: none;
+    margin: 0;
+}
+
+.d360-table-card {
+    overflow: hidden;
+}
+
+.d360-table-scroll {
+    overflow-x: auto;
+}
+
+.d360-document-table {
+    border: 0;
+    box-shadow: none;
+}
+
+.d360-document-table th,
+.d360-document-table td {
+    padding: 14px 12px;
+    vertical-align: middle;
+}
+
+.d360-document-table th {
+    color: var(--d360-color-muted);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.d360-document-table__order-link {
+    color: var(--d360-color-brand-strong);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.d360-document-table__customer-name {
+    display: block;
+    font-weight: 600;
+}
+
+.d360-document-table__customer-email {
+    display: block;
+    margin-top: 3px;
+    color: var(--d360-color-muted);
+    font-size: 12px;
+    word-break: break-word;
+}
+
+.d360-document-table__badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.d360-document-table__actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    width: 190px;
+    margin-left: auto;
+}
+
+.d360-document-table__actions-heading {
+    width: 190px;
+    text-align: right !important;
+}
+
+.d360-action-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    min-height: 34px;
+    padding: 5px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #fff;
+    color: var(--d360-color-brand-strong);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.d360-action-link:hover,
+.d360-action-link:focus-visible {
+    border-color: var(--d360-color-brand);
+    color: var(--d360-color-brand-strong);
+    box-shadow: 0 0 0 1px var(--d360-color-brand);
+    outline: 0;
+}
+
+.d360-action-link[disabled] {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.d360-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 16px;
+    border-top: 1px solid var(--d360-color-border);
+}
+
+.d360-pagination__buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.d360-pagination__summary {
+    color: var(--d360-color-muted);
+}
+
+.d360-dialog {
+    width: min(94vw, 520px);
+    padding: 0;
+    border: 0;
+    border-radius: var(--d360-radius-lg);
+    box-shadow: 0 26px 80px rgba(15, 23, 42, 0.3);
+}
+
+.d360-dialog::backdrop {
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(2px);
+}
+
+.d360-dialog__content {
+    margin: 0;
+}
+
+.d360-dialog__header,
+.d360-dialog__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 18px 20px;
+}
+
+.d360-dialog__header {
+    border-bottom: 1px solid var(--d360-color-border);
+}
+
+.d360-dialog__header h2 {
+    margin: 0;
+}
+
+.d360-dialog__close {
+    display: inline-grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border: 0;
+    border-radius: var(--d360-radius-sm);
+    background: transparent;
+    color: var(--d360-color-muted);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.d360-dialog__close:hover,
+.d360-dialog__close:focus-visible {
+    background: #eef2f7;
+    color: var(--d360-color-text);
+}
+
+.d360-dialog__body {
+    display: grid;
+    gap: 16px;
+    padding: 20px;
+}
+
+.d360-dialog__context,
+.d360-help-text {
+    margin: 0;
+    color: var(--d360-color-muted);
+}
+
+.d360-dialog__footer {
+    justify-content: flex-end;
+    border-top: 1px solid var(--d360-color-border);
+    background: var(--d360-color-surface-soft);
+}
+
+.d360-checkbox {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+}
+
+.d360-checkbox input {
+    margin: 0;
+}
+
+@media (max-width: 1250px) {
+    .d360-document-center-admin .d360-action-toolbar {
+        grid-template-columns: repeat(3, minmax(160px, 1fr));
+    }
+
+    .d360-document-center-admin .d360-field--search {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 782px) {
+    .d360-document-center-admin .d360-action-toolbar {
+        grid-template-columns: 1fr;
+    }
+
+    .d360-document-center-admin .d360-field--search {
+        grid-column: auto;
+    }
+
+    .d360-document-center-admin .d360-action-toolbar__actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .d360-document-table thead {
+        display: none;
+    }
+
+    .d360-document-table,
+    .d360-document-table tbody,
+    .d360-document-table tr,
+    .d360-document-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .d360-document-table tr {
+        padding: 10px 0;
+        border-bottom: 1px solid var(--d360-color-border);
+    }
+
+    .d360-document-table td {
+        display: grid;
+        grid-template-columns: 105px 1fr;
+        gap: 12px;
+        padding: 8px 14px;
+        border: 0;
+    }
+
+    .d360-document-table td::before {
+        content: attr(data-label);
+        color: var(--d360-color-muted);
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+
+    .d360-document-table__actions {
+        width: min(100%, 260px);
+        margin-left: 0;
+        justify-content: flex-start;
+    }
+
+    .d360-pagination {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 420px) {
+    .d360-document-table__actions {
+        grid-template-columns: 1fr;
+    }
+}

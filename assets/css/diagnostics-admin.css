@@ -1,0 +1,25 @@
+.d360-diagnostics-actions {
+    margin-bottom: var(--d360-space-8);
+}
+
+.d360-diagnostics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: var(--d360-space-8);
+}
+
+.d360-diagnostics-admin .d360-section-header {
+    margin-top: var(--d360-space-6);
+}
+
+.d360-diagnostics-admin__timestamp {
+    margin: var(--d360-space-4) 0 var(--d360-space-8);
+    color: var(--d360-color-muted);
+    font-size: 12px;
+}
+
+@media (max-width: 900px) {
+    .d360-diagnostics-grid,
+    .d360-responsive-grid--actions {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,131 @@
+/*
+ * VitePOS document actions.
+ *
+ * This stylesheet only enhances the existing VitePOS print dropdown. It does
+ * not replace the dropdown, alter its JavaScript behaviour or touch the sale.
+ */
+
+.d360-vitepos-document-menu {
+    min-width: 230px !important;
+    padding: 8px !important;
+    border: 1px solid var(--d360-color-border, #dbe3ee) !important;
+    border-radius: var(--d360-radius-md, 12px) !important;
+    background: var(--d360-color-surface, #fff) !important;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, .22) !important;
+    overflow: hidden;
+}
+
+.d360-vitepos-document-menu > .d360-vitepos-document-menu__action {
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 8px;
+    width: 100% !important;
+    min-height: 42px;
+    margin: 0 0 6px !important;
+    padding: 9px 11px !important;
+    border: 1px solid var(--d360-color-border, #dbe3ee) !important;
+    border-radius: var(--d360-radius-sm, 8px) !important;
+    background: var(--d360-color-surface, #fff) !important;
+    color: var(--d360-color-text, #3a3a3a) !important;
+    font: inherit;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    line-height: 1.25;
+    text-align: left;
+    transition: border-color .15s ease, background .15s ease,
+        box-shadow .15s ease, transform .15s ease;
+}
+
+.d360-vitepos-document-menu > .d360-vitepos-document-menu__action:last-child {
+    margin-bottom: 0 !important;
+}
+
+.d360-vitepos-document-menu > .d360-vitepos-document-menu__action:hover,
+.d360-vitepos-document-menu > .d360-vitepos-document-menu__action:focus-visible {
+    border-color: var(--d360-color-brand, #0274be) !important;
+    background: var(--d360-color-brand-soft, #e8f4fb) !important;
+    color: var(--d360-color-brand-strong, #07619d) !important;
+    box-shadow: 0 0 0 3px rgba(36, 87, 214, .14) !important;
+    outline: 0;
+}
+
+.d360-vitepos-document-menu > .d360-vitepos-document-menu__action:active {
+    transform: translateY(1px);
+}
+
+.d360-vitepos-document-menu > .d360-vitepos-document-menu__action [aria-hidden="true"] {
+    display: inline-grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    flex: 0 0 24px;
+    border-radius: 7px;
+    background: var(--d360-color-surface-soft, #f7f9fc);
+    font-size: 15px;
+    line-height: 1;
+}
+
+.d360-vitepos-document-action {
+    min-height: 38px;
+    border-radius: var(--d360-radius-sm, 8px) !important;
+}
+
+@media (max-width: 420px) {
+    .d360-vitepos-document-menu {
+        min-width: min(260px, calc(100vw - 32px)) !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .d360-vitepos-document-menu > .d360-vitepos-document-menu__action {
+        transition: none;
+    }
+}
+
+/* VERI*FACTU fiscal footer is embedded in the native printable receipt only. */
+.d360-verifactu-receipt {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    margin: 14px auto 4px;
+    padding-top: 10px;
+    border-top: 1px dashed currentColor;
+    text-align: center;
+    page-break-inside: avoid;
+}
+
+.d360-verifactu-receipt__label,
+.d360-verifactu-receipt__number,
+.d360-verifactu-receipt__text,
+.d360-verifactu-receipt__test {
+    font-size: 10px;
+    line-height: 1.25;
+}
+
+.d360-verifactu-receipt__qr {
+    display: block;
+    width: 34mm;
+    height: 34mm;
+    max-width: 128px;
+    max-height: 128px;
+}
+
+.d360-verifactu-receipt__number,
+.d360-verifactu-receipt__text {
+    font-weight: 700;
+}
+
+.d360-verifactu-receipt__test {
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+@media print {
+    .d360-verifactu-receipt__qr {
+        width: 34mm !important;
+        height: 34mm !important;
+        max-width: none !important;
+        max-height: none !important;
+    }
+}

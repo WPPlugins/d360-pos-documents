@@ -1,0 +1,1810 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: D360 POS Documents\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%1$s · Planned channel: %2$s. No active fiscal operations."
+msgstr "%1$s · Canal previsto: %2$s. Sin operaciones fiscales activas."
+
+msgid "%d invoices found. The preview shows up to 200."
+msgstr "%d facturas localizadas. La vista previa muestra un máximo de 200."
+
+msgid ".p12/.pfx file"
+msgstr "Archivo .p12/.pfx"
+
+msgid "A customer with that email already exists."
+msgstr "Ya existe un cliente con ese email."
+
+msgid "A full invoice needs a valid recipient tax ID."
+msgstr "La factura ordinaria necesita un NIF de destinatario válido."
+
+msgid "A full invoice needs the recipient's name or legal name."
+msgstr "La factura ordinaria necesita nombre o razón social del destinatario."
+
+msgid "A sale is never blocked by a communication problem."
+msgstr "La venta nunca se bloquea por una incidencia de comunicación."
+
+msgid "A single source of truth"
+msgstr "Una sola fuente de verdad"
+
+msgid "AEAT test"
+msgstr "Pruebas AEAT"
+
+msgid "AEAT test environment"
+msgstr "Entorno de pruebas AEAT"
+
+msgid "API available"
+msgstr "API disponible"
+
+msgid "Access allowed"
+msgstr "Acceso permitido"
+
+msgid "Access denied"
+msgstr "Acceso denegado"
+
+msgid "Account and license"
+msgstr "Cuenta y licencia"
+
+msgid "Actions"
+msgstr "Acciones"
+
+msgid "Activate WooCommerce to check the order storage."
+msgstr "Activa WooCommerce para comprobar el almacenamiento de pedidos."
+
+msgid "Active"
+msgstr "Activo"
+
+msgid "Add yearly suffix"
+msgstr "Añadir sufijo anual"
+
+msgid "Address"
+msgstr "Dirección"
+
+msgid "Adds the invoice and the Document Center without changing the internal VitePOS bundles."
+msgstr "Integra factura y Centro Documental sin modificar los bundles internos de VitePOS."
+
+msgid "Adjust the list density without changing how WooCommerce queries orders."
+msgstr "Ajusta la densidad de la lista sin cambiar cómo WooCommerce consulta los pedidos."
+
+msgid "Administrative permissions and ability to work with temporary and document files."
+msgstr "Permisos administrativos y capacidad de trabajo con archivos temporales/documentales."
+
+msgid "Administrative privacy"
+msgstr "Privacidad administrativa"
+
+msgid "All"
+msgstr "Todos"
+
+msgid "Allow F2 simplified invoices for orders that are not marked as full invoices"
+msgstr "Permitir factura simplificada F2 para pedidos que no estén marcados como factura ordinaria"
+
+msgid "Amount"
+msgstr "Importe"
+
+msgid "An action is already in progress for this document and destination."
+msgstr "Ya hay una acción en curso para este documento y destino."
+
+msgid "An active VitePOS edition was detected."
+msgstr "Se ha detectado una edición activa de VitePOS."
+
+msgid "Apply filters"
+msgstr "Aplicar filtros"
+
+msgid "Apply the improved style to the document menu"
+msgstr "Aplicar estilo mejorado al menú documental"
+
+msgid "Architecture present but with no fiscal operations enabled."
+msgstr "Arquitectura presente pero sin operaciones fiscales habilitadas."
+
+msgid "Architecture ready"
+msgstr "Arquitectura preparada"
+
+msgid "Availability of support traces without showing sensitive data."
+msgstr "Disponibilidad de trazas para soporte sin mostrar datos sensibles."
+
+msgid "Availability of the REST routes used by Documents."
+msgstr "Disponibilidad de las rutas REST utilizadas por Documents."
+
+msgid "Available"
+msgstr "Disponible"
+
+msgid "Available actions"
+msgstr "Acciones disponibles"
+
+msgid "Available in a future update"
+msgstr "Disponible en una actualización futura"
+
+msgid "Base versions and order storage."
+msgstr "Versiones base y almacenamiento de pedidos."
+
+msgid "Before the first invoice:"
+msgstr "Antes de la primera factura:"
+
+msgid "Boundary ready for a future commercial connection without coupling it to local operations."
+msgstr "Frontera preparada para una futura conexión comercial sin acoplarla a la operativa local."
+
+msgid "COMING SOON"
+msgstr "PRÓXIMAMENTE"
+
+msgid "Can be prepared"
+msgstr "Preparables"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Cancel invoice"
+msgstr "Anular"
+
+msgid "Cancellation requires an entry accepted by the AEAT."
+msgstr "La anulación requiere un alta aceptada por la AEAT."
+
+msgid "Cannot be verified"
+msgstr "No verificable"
+
+msgid "Certificate"
+msgstr "Certificado"
+
+msgid "Channels"
+msgstr "Canales"
+
+msgid "Check permissions, HPOS, PDF, email, REST and logs with the read-only diagnostics."
+msgstr "Comprueba permisos, HPOS, PDF, Email, REST y registros mediante el diagnóstico de solo lectura."
+
+msgid "Check readiness and fiscal records of the release candidate."
+msgstr "Consulta readiness y registros fiscales de la RC."
+
+msgid "Check requirements"
+msgstr "Comprobar requisitos"
+
+msgid "Check that the order includes a valid phone number before opening the WhatsApp delivery."
+msgstr "Comprueba que el pedido incluye un teléfono válido antes de abrir el envío por WhatsApp."
+
+msgid "Check the commercial information published by Digitalizat360 manually."
+msgstr "Consulta manualmente la información comercial publicada por Digitalizat360."
+
+msgid "Check the technical status of the point of sale at a glance and find problems before opening a support ticket."
+msgstr "Comprueba de un vistazo el estado técnico del TPV y localiza problemas antes de abrir una incidencia."
+
+msgid "Checks WooCommerce, HPOS, VitePOS, PDF, email and permissions."
+msgstr "Comprueba WooCommerce, HPOS, VitePOS, PDF, correo y permisos."
+
+msgid "Classic mode"
+msgstr "Modo clásico"
+
+msgid "Clear"
+msgstr "Limpiar"
+
+msgid "Click the button: the free engine that creates the invoice PDFs is installed and set up automatically."
+msgstr "Pulsa el botón: se instala y se configura solo el motor gratuito que crea los PDF de las facturas."
+
+msgid "Click to Chat channel ready for assisted delivery."
+msgstr "Canal Click to Chat preparado para entrega asistida."
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Coming soon"
+msgstr "Próximamente"
+
+msgid "Coming soon."
+msgstr "Próximamente."
+
+msgid "Commercial provider not configured"
+msgstr "Proveedor comercial no configurado"
+
+msgid "Communication"
+msgstr "Comunicación"
+
+msgid "Compatibility"
+msgstr "Compatibilidad"
+
+msgid "Components and features"
+msgstr "Componentes y funciones"
+
+msgid "Configured"
+msgstr "Configuradas"
+
+msgid "Controlled test"
+msgstr "Prueba controlada"
+
+msgid "Correct and resend"
+msgstr "Corregir y reenviar"
+
+msgid "Correct the data first (settings or order). It is sent as a correction with the same invoice."
+msgstr "Corrige antes los datos (configuración o pedido). Se envía como subsanación con la misma factura."
+
+msgid "Corrective invoices"
+msgstr "Facturas rectificativas"
+
+msgid "Could not connect to WordPress.org. Try again later or install it from Plugins → Add New."
+msgstr "No se pudo conectar con WordPress.org. Inténtalo más tarde o instálalo desde Plugins → Añadir nuevo."
+
+msgid "Could not load."
+msgstr "No se ha podido cargar."
+
+msgid "Could not send."
+msgstr "No se ha podido enviar."
+
+msgid "Create customer"
+msgstr "Crear cliente"
+
+msgid "Create historical/manual invoice"
+msgstr "Crear factura histórica/manual"
+
+msgid "Create order and invoice"
+msgstr "Crear pedido y factura"
+
+msgid "Creates an order with free-text lines. The date and the user who entered it are kept for auditing."
+msgstr "Crea un pedido con conceptos libres. La fecha y el usuario que lo mecanizan se conservan para auditoría."
+
+msgid "Credit note number"
+msgstr "Número rectificativa"
+
+msgid "Credit note preview"
+msgstr "Vista previa de factura rectificativa"
+
+msgid "Credit notes"
+msgstr "Rectificativas"
+
+msgid "Current document"
+msgstr "Documento actual"
+
+msgid "Customer"
+msgstr "Cliente"
+
+msgid "Customer not found."
+msgstr "Cliente no encontrado."
+
+msgid "Customer portal pending"
+msgstr "Portal del cliente pendiente"
+
+msgid "Customer tax ID meta key"
+msgstr "Meta NIF cliente"
+
+msgid "Customer without a name"
+msgstr "Cliente sin nombre"
+
+msgid "Customer, email or number"
+msgstr "Cliente, email o número"
+
+msgid "D360 POS Documents options"
+msgstr "Opciones de D360 POS Documents"
+
+msgid "Date"
+msgstr "Fecha"
+
+msgid "Date and place"
+msgstr "Fecha y lugar"
+
+msgid "Day"
+msgstr "Día"
+
+msgid "Declaration"
+msgstr "Declaración"
+
+msgid "Delete certificate"
+msgstr "Eliminar certificado"
+
+msgid "Details of the software manufacturer, not of the shop using it."
+msgstr "Dato del fabricante del software, no del comercio usuario."
+
+msgid "Detect WooCommerce and VitePOS"
+msgstr "Detectar WooCommerce y VitePOS"
+
+msgid "Detection of the point of sale and the document bridge."
+msgstr "Detección del TPV y del bridge documental."
+
+msgid "Diagnostics"
+msgstr "Diagnóstico"
+
+msgid "Diagnostics Center"
+msgstr "Centro de Diagnóstico"
+
+msgid "Diagnostics generated: %s UTC"
+msgstr "Diagnóstico generado: %s UTC"
+
+msgid "Direct resend"
+msgstr "Reenvío directo"
+
+msgid "Dismiss"
+msgstr "Descartar"
+
+msgid "Do you want to send this invoice to the customer?"
+msgstr "¿Quieres enviar esta factura al cliente?"
+
+msgid "Document"
+msgstr "Documento"
+
+msgid "Document Center"
+msgstr "Centro Documental"
+
+msgid "Document Center list"
+msgstr "Listado del Centro Documental"
+
+msgid "Document action completed via %1$s. Destination: %2$s. User: %3$s. Action ID: %4$s."
+msgstr "Acción documental completada mediante %1$s. Destino: %2$s. Usuario: %3$s. Action ID: %4$s."
+
+msgid "Document actions"
+msgstr "Acciones documentales"
+
+msgid "Document actions use the digitalizat360-pos-toolkit source."
+msgstr "Las acciones documentales utilizan la fuente digitalizat360-pos-toolkit."
+
+msgid "Document bridge"
+msgstr "Bridge documental"
+
+msgid "Document center"
+msgstr "Centro documental"
+
+msgid "Document delivery"
+msgstr "Entrega documental"
+
+msgid "Document generation untouched"
+msgstr "Generación documental intacta"
+
+msgid "Document generation, storage and access."
+msgstr "Generación, materialización y acceso documental."
+
+msgid "Document not available"
+msgstr "Documento no disponible"
+
+msgid "Document not found."
+msgstr "Documento no encontrado."
+
+msgid "Document type"
+msgstr "Tipo de documento"
+
+msgid "Documents"
+msgstr "Documentos"
+
+msgid "Documents and PDF"
+msgstr "Documentos y PDF"
+
+msgid "Documents can load in WooCommerce, but point of sale actions require VitePOS Lite or Pro."
+msgstr "Documents puede cargar en WooCommerce, pero las acciones TPV requieren VitePOS Lite o Pro."
+
+msgid "Documents does not replace VitePOS printing; it only improves the look of the document actions added to the native menu."
+msgstr "Documents no sustituye la impresión de VitePOS; solo mejora visualmente las acciones documentales añadidas al menú nativo."
+
+msgid "Documents does not use direct SQL and works with the APIs of the current site."
+msgstr "Documents no utiliza SQL directo y opera con las APIs del sitio actual."
+
+msgid "Documents is also compatible with the classic order storage."
+msgstr "Documents es compatible también con el almacenamiento clásico de pedidos."
+
+msgid "Documents is loaded, but some checks are worth reviewing."
+msgstr "Documents está cargado, pero hay comprobaciones que conviene revisar."
+
+msgid "Documents keeps working locally. No licenses are validated, no accounts are queried and no commercial updates are checked."
+msgstr "Documents continúa funcionando localmente. No se validan licencias, no se consultan cuentas y no se buscan actualizaciones comerciales."
+
+msgid "Documents not activated"
+msgstr "Documents no activado"
+
+msgid "Documents pagination"
+msgstr "Paginación de documentos"
+
+msgid "Documents requires PHP 8.1 or later."
+msgstr "Documents requiere PHP 8.1 o superior."
+
+msgid "Documents requires WordPress 6.4 or later."
+msgstr "Documents requiere WordPress 6.4 o superior."
+
+msgid "Documents reuses the official PDF from PDF Invoices & Packing Slips. It does not change orders or add a second generator."
+msgstr "Documents reutiliza el PDF oficial de PDF Invoices & Packing Slips. No altera pedidos ni crea un segundo generador."
+
+msgid "Documents uses the WordPress transport; an SMTP plugin is not required if the server already delivers email correctly."
+msgstr "Documents usa el transporte de WordPress; un plugin SMTP no es obligatorio si el servidor ya entrega correo correctamente."
+
+msgid "Documents, filters, downloads and resends."
+msgstr "Documentos, filtros, descargas y reenvíos."
+
+msgid "Does not limit local features"
+msgstr "No limita funciones locales"
+
+msgid "Download"
+msgstr "Descargar"
+
+msgid "Download PDF"
+msgstr "Descargar PDF"
+
+msgid "Each territory keeps its own technical boundary to avoid assuming a common fiscal transport."
+msgstr "Cada territorio mantiene su propio límite técnico para evitar asumir un transporte fiscal común."
+
+msgid "Email address"
+msgstr "Correo electrónico"
+
+msgid "Email and document delivery channels."
+msgstr "Email y canales de entrega documental."
+
+msgid "Enable VERI*FACTU submission"
+msgstr "Activar remisión VERI*FACTU"
+
+msgid "Enable credit notes"
+msgstr "Activar facturas rectificativas"
+
+msgid "Enter a phone number."
+msgstr "Introduce un número de teléfono."
+
+msgid "Enter a valid email address."
+msgstr "Introduce una dirección de correo electrónico válida."
+
+msgid "Enter the phone number in international format, for example +34600111222."
+msgstr "Introduce el teléfono en formato internacional, por ejemplo +34600111222."
+
+msgid "Enter the phone number with the international prefix."
+msgstr "Introduce el teléfono con prefijo internacional."
+
+msgid "Environment"
+msgstr "Entorno"
+
+msgid "Errors"
+msgstr "Errores"
+
+msgid "Exactly as registered with the Tax Agency. If you are self-employed: surnames and name (as in your certificate), not your trade name."
+msgstr "Exactamente como figura en Hacienda. Si eres autónomo: apellidos y nombre (como en tu certificado), no el nombre comercial."
+
+msgid "Example: R0001F26."
+msgstr "Ejemplo: R0001F26."
+
+msgid "Export CSV"
+msgstr "Exportar CSV"
+
+msgid "Export all filtered"
+msgstr "Exportar todo lo filtrado"
+
+msgid "Export invoices"
+msgstr "Exportar facturas"
+
+msgid "Export selected"
+msgstr "Exportar seleccionadas"
+
+msgid "Filter"
+msgstr "Filtrar"
+
+msgid "Filter by order, customer, status or date."
+msgstr "Filtra por pedido, cliente, estado o fecha."
+
+msgid "Find documents"
+msgstr "Localizar documentos"
+
+msgid "Find, review and deliver invoices without opening each order."
+msgstr "Busca, revisa y entrega facturas sin entrar pedido por pedido."
+
+msgid "Fiscal integration loaded. See its own screen for readiness and production blockers."
+msgstr "Integración fiscal cargada. Consulta su pantalla específica para conocer readiness y bloqueadores de producción."
+
+msgid "Fiscal integration planned for a future update."
+msgstr "Integración fiscal prevista para una actualización futura."
+
+msgid "Fiscal record not found."
+msgstr "Registro fiscal no encontrado."
+
+msgid "For support"
+msgstr "Para soporte"
+
+msgid "From"
+msgstr "Desde"
+
+msgid "Full and partial"
+msgstr "Total y parcial"
+
+msgid "General environment and optional integrations."
+msgstr "Entorno general e integraciones opcionales."
+
+msgid "Generate and submit"
+msgstr "Generar y remitir"
+
+msgid "Generating PDF invoice…"
+msgstr "Generando factura PDF…"
+
+msgid "Getting started"
+msgstr "Primeros pasos"
+
+msgid "Go to the screens that are usually needed during a technical review."
+msgstr "Accede a las pantallas que suelen utilizarse durante una revisión técnica."
+
+msgid "Group by"
+msgstr "Agrupar por"
+
+msgid "Group by customer or date and download an HPOS-compatible Excel file."
+msgstr "Agrupa por cliente o fecha y descarga un Excel compatible con HPOS."
+
+msgid "Grouped summary"
+msgstr "Resumen agrupado"
+
+msgid "Hello %s,"
+msgstr "Hola %s,"
+
+msgid "Highest amount"
+msgstr "Mayor importe"
+
+msgid "Historical invoice"
+msgstr "Factura histórica"
+
+msgid "Historical/manual invoice"
+msgstr "Factura histórica/manual"
+
+msgid "I confirm that I have completed real QA and the responsible declaration before using production."
+msgstr "Confirmo que he completado QA real y la declaración responsable antes de usar producción."
+
+msgid "I confirm that my business and transaction meet the legal requirements to issue simplified invoices."
+msgstr "Confirmo que mi actividad y operación cumplen los requisitos legales para emitir factura simplificada."
+
+msgid "ID/Tax ID"
+msgstr "DNI/NIF"
+
+msgid "Identifier code"
+msgstr "Código identificador"
+
+msgid "If an error appears, write down the name of the check and review WooCommerce > Status > Logs using the digitalizat360-pos-toolkit source. This panel never shows certificates, passwords, internal paths or customer content."
+msgstr "Si aparece un error, anota el nombre de la comprobación y revisa WooCommerce > Estado > Registros usando la fuente digitalizat360-pos-toolkit. Este panel nunca muestra certificados, contraseñas, rutas internas ni contenido de clientes."
+
+msgid "If an option belongs to another plugin, set it there. This separation reduces conflicts, makes support easier and keeps compatibility with future versions of WooCommerce and VitePOS."
+msgstr "Si una opción pertenece a otro plugin, configúrala allí. Esta separación reduce conflictos, facilita soporte y mantiene compatibilidad con futuras versiones de WooCommerce y VitePOS."
+
+msgid "Install and activate WooCommerce before continuing."
+msgstr "Instala y activa WooCommerce antes de continuar."
+
+msgid "Install and set up now"
+msgstr "Instalar y configurar ahora"
+
+msgid "Install and set up the invoice engine"
+msgstr "Instalar y configurar el motor de facturas"
+
+msgid "Install or activate PDF Invoices & Packing Slips for WooCommerce to use PDF invoices."
+msgstr "Instala o activa PDF Invoices & Packing Slips for WooCommerce para usar facturas PDF."
+
+msgid "Installation number"
+msgstr "Número de instalación"
+
+msgid "Insufficient"
+msgstr "Insuficiente"
+
+msgid "Integration not operational yet"
+msgstr "Integración todavía no operativa"
+
+msgid "Internal order #%d"
+msgstr "Pedido interno #%d"
+
+msgid "Invoice"
+msgstr "Factura"
+
+msgid "Invoice and WhatsApp conversation ready. Attach the PDF and press send."
+msgstr "Factura y conversación de WhatsApp preparadas. Adjunta el PDF y pulsa enviar."
+
+msgid "Invoice and WhatsApp ready. Attach the PDF and press send."
+msgstr "Factura y WhatsApp preparados. Adjunta el PDF y pulsa enviar."
+
+msgid "Invoice engine ready. Documents can now create PDF invoices."
+msgstr "Motor de facturas listo. Documents ya puede crear las facturas en PDF."
+
+msgid "Invoice for order #%s"
+msgstr "Factura del pedido #%s"
+
+msgid "Invoice from VitePOS"
+msgstr "Factura desde VitePOS"
+
+msgid "Invoice number"
+msgstr "Número de factura"
+
+msgid "Invoice pending numbering"
+msgstr "Factura pendiente de numeración"
+
+msgid "Invoice prepared for delivery via WhatsApp. Destination: %1$s. User: %2$s. Action ID: %3$s."
+msgstr "Factura preparada para envío mediante WhatsApp. Destino: %1$s. Usuario: %2$s. Action ID: %3$s."
+
+msgid "Invoice reports"
+msgstr "Informes de facturas"
+
+msgid "Invoice reports and export"
+msgstr "Informes y exportación de facturas"
+
+msgid "Invoice sent again successfully."
+msgstr "Factura reenviada correctamente."
+
+msgid "Invoice sent manually from D360 POS Documents. Recipient: %1$s. User: %2$s. Action ID: %3$s."
+msgstr "Factura enviada manualmente desde D360 POS Documents. Destinatario: %1$s. Usuario: %2$s. Action ID: %3$s."
+
+msgid "Invoice sent successfully via WhatsApp."
+msgstr "Factura enviada correctamente por WhatsApp."
+
+msgid "Invoice sent successfully."
+msgstr "Factura enviada correctamente."
+
+msgid "Issue automatically when the refund is created"
+msgstr "Emitir automáticamente al crear el reembolso"
+
+msgid "Issue credit note"
+msgstr "Emitir factura rectificativa"
+
+msgid "Issued: %s"
+msgstr "Emitida: %s"
+
+msgid "Last 20 records"
+msgstr "Últimos 20 registros"
+
+msgid "Legal name of the invoicing software producer"
+msgstr "Razón social del productor del SIF"
+
+msgid "License"
+msgstr "Licencia"
+
+msgid "Links only open when the administrator decides to use them."
+msgstr "Los enlaces solo se abren cuando el administrador decide utilizarlos."
+
+msgid "Loaded"
+msgstr "Cargado"
+
+msgid "Loading document information…"
+msgstr "Cargando información del documento…"
+
+msgid "Loading documents…"
+msgstr "Cargando documentos…"
+
+msgid "Loading order details…"
+msgstr "Cargando datos del pedido…"
+
+msgid "Local and secure setup for the %s edition."
+msgstr "Puesta en marcha local y segura para la edición %s."
+
+msgid "Look for the digitalizat360-pos-toolkit source."
+msgstr "Busca la fuente digitalizat360-pos-toolkit."
+
+msgid "Lowest amount"
+msgstr "Menor importe"
+
+msgid "Mail"
+msgstr "Correo"
+
+msgid "Module disabled"
+msgstr "Módulo desactivado"
+
+msgid "Module enabled"
+msgstr "Módulo activado"
+
+msgid "Month"
+msgstr "Mes"
+
+msgid "NOT OPERATIONAL"
+msgstr "NO OPERATIVO"
+
+msgid "Need attention"
+msgstr "Requieren atención"
+
+msgid "Needed to attach, download and send the document securely."
+msgstr "Necesario para adjuntar, descargar y transmitir el documento de forma segura."
+
+msgid "Newest"
+msgstr "Más recientes"
+
+msgid "Next"
+msgstr "Siguiente"
+
+msgid "No action needed"
+msgstr "Sin acción necesaria"
+
+msgid "No automatic requests"
+msgstr "Sin consultas automáticas"
+
+msgid "No customer was given."
+msgstr "No se ha indicado ningún cliente."
+
+msgid "No delivery channels available."
+msgstr "No hay canales documentales disponibles."
+
+msgid "No documents"
+msgstr "No hay documentos"
+
+msgid "No email"
+msgstr "Sin email"
+
+msgid "No number"
+msgstr "Sin número"
+
+msgid "No portal URL or account integration is made up. It will be configured once there is an approved provider and real contract details."
+msgstr "No se inventa una URL de portal ni una integración de cuenta. Se configurará cuando exista un proveedor aprobado y datos contractuales reales."
+
+msgid "No technical errors or warnings were found in the available checks."
+msgstr "No se han detectado errores ni avisos técnicos en las comprobaciones disponibles."
+
+msgid "No valid certificate was received."
+msgstr "No se ha recibido un certificado válido."
+
+msgid "Not allowed."
+msgstr "No autorizado."
+
+msgid "Not available"
+msgstr "No disponible"
+
+msgid "Not checked"
+msgstr "No comprobado"
+
+msgid "Not configured"
+msgstr "No configuradas"
+
+msgid "Not connected"
+msgstr "Sin conectar"
+
+msgid "Not detected"
+msgstr "No detectado"
+
+msgid "Not found"
+msgstr "No detectada"
+
+msgid "Not given"
+msgstr "No indicado"
+
+msgid "Not issued"
+msgstr "No emitida"
+
+msgid "Not loaded"
+msgstr "No cargado"
+
+msgid "Not managed"
+msgstr "No gestionada"
+
+msgid "Number"
+msgstr "Número"
+
+msgid "OK"
+msgstr "Correcto"
+
+msgid "Off"
+msgstr "Desactivada"
+
+msgid "Official Documents Pro page"
+msgstr "Ficha oficial de Documents Pro"
+
+msgid "Oldest"
+msgstr "Más antiguos"
+
+msgid "On"
+msgstr "Activa"
+
+msgid "On + log"
+msgstr "Activa + log"
+
+msgid "On this page"
+msgstr "En esta página"
+
+msgid "Only administrators with WooCommerce permissions can manage and download documents."
+msgstr "Solo los administradores con permisos de WooCommerce pueden gestionar y descargar documentos."
+
+msgid "Only an entry rejected by the AEAT can be corrected and resent."
+msgstr "Solo se puede corregir y reenviar un alta rechazada por la AEAT."
+
+msgid "Only an existing entry record can be cancelled."
+msgstr "Solo puede anularse un registro de alta existente."
+
+msgid "Only positive-amount invoices are automated. Corrections and refunds require a specific flow."
+msgstr "Solo se automatizan facturas de importe positivo. Rectificaciones y devoluciones requieren flujo específico."
+
+msgid "Only settings that really belong to Documents are shown."
+msgstr "Solo aparecen ajustes que pertenecen realmente a Documents."
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Open Diagnostics"
+msgstr "Abrir Diagnóstico"
+
+msgid "Open Document Center"
+msgstr "Abrir Centro Documental"
+
+msgid "Open Getting started"
+msgstr "Abrir Primeros pasos"
+
+msgid "Open PDF invoice"
+msgstr "Abrir factura PDF"
+
+msgid "Open WhatsApp"
+msgstr "Abrir WhatsApp"
+
+msgid "Open WooCommerce emails"
+msgstr "Abrir Email de WooCommerce"
+
+msgid "Open each system without copying its options into Documents."
+msgstr "Accede a cada sistema sin copiar sus opciones dentro de Documents."
+
+msgid "Open invoice"
+msgstr "Abrir factura"
+
+msgid "Open product"
+msgstr "Abrir producto"
+
+msgid "Open the PDF to print it."
+msgstr "Abrir PDF para imprimir."
+
+msgid "Operation"
+msgstr "Operación"
+
+msgid "Operations will only be enabled after implementing and validating, per territory, the XML, signature, submission, cancellations, corrections, storage and registration of the guarantor software."
+msgstr "La operativa solo se habilitará después de implementar y validar por territorio XML, firma, remisión, anulaciones, correcciones, conservación y registro del software garante."
+
+msgid "Optional"
+msgstr "Opcional"
+
+msgid "Order"
+msgstr "Pedido"
+
+msgid "Order #%1$d, refund #%2$d, amount -%3$s."
+msgstr "Pedido #%1$d, reembolso #%2$d, importe -%3$s."
+
+msgid "Order #%1$s · %2$s"
+msgstr "Pedido #%1$s · %2$s"
+
+msgid "Order ID"
+msgstr "ID del pedido"
+
+msgid "Order ascending"
+msgstr "Pedido ascendente"
+
+msgid "Order descending"
+msgstr "Pedido descendente"
+
+msgid "Order, name or email"
+msgstr "Pedido, nombre o email"
+
+msgid "Orders per page"
+msgstr "Pedidos por página"
+
+msgid "Original invoice"
+msgstr "Factura original"
+
+msgid "Original invoice:"
+msgstr "Factura original:"
+
+msgid "PDF Invoices & Packing Slips is not available."
+msgstr "PDF Invoices & Packing Slips no está disponible."
+
+msgid "PDF Invoices not available"
+msgstr "PDF Invoices no disponible"
+
+msgid "PDF available"
+msgstr "PDF disponible"
+
+msgid "PDF files"
+msgstr "Archivos PDF"
+
+msgid "PDF not available"
+msgstr "PDF no disponible"
+
+msgid "PDFs available"
+msgstr "PDF disponibles"
+
+msgid "PKCS#12 (.p12/.pfx) encrypted in WordPress; the password is not stored as plain text."
+msgstr "PKCS#12 (.p12/.pfx) cifrado en WordPress; la contraseña no se guarda en texto plano."
+
+msgid "PRODUCTION"
+msgstr "PRODUCCIÓN"
+
+msgid "Page %1$s of %2$s · %3$s orders"
+msgstr "Página %1$s de %2$s · %3$s pedidos"
+
+msgid "Partial"
+msgstr "Parcial"
+
+msgid "Passed"
+msgstr "Correctos"
+
+msgid "Password"
+msgstr "Contraseña"
+
+msgid "Payment method"
+msgstr "Forma de pago"
+
+msgid "Payment methods"
+msgstr "Métodos de pago"
+
+msgid "Pending"
+msgstr "Pendiente"
+
+msgid "Permissions and files"
+msgstr "Permisos y archivos"
+
+msgid "Permissions and integrations"
+msgstr "Permisos e integraciones"
+
+msgid "Platform"
+msgstr "Plataforma"
+
+msgid "Please find attached the invoice for your order #%s."
+msgstr "Adjuntamos la factura correspondiente a tu pedido #%s."
+
+msgid "Point of sale permissions"
+msgstr "Permisos TPV"
+
+msgid "Prefix or series"
+msgstr "Prefijo o serie"
+
+msgid "Prepare delivery"
+msgstr "Preparar envío"
+
+msgid "Prepare the invoice and the WhatsApp conversation."
+msgstr "Preparar la factura y la conversación de WhatsApp."
+
+msgid "Prepared"
+msgstr "Lista"
+
+msgid "Preparing PDF invoice…"
+msgstr "Preparando factura PDF…"
+
+msgid "Preparing WhatsApp…"
+msgstr "Preparando WhatsApp…"
+
+msgid "Preparing the invoice and WhatsApp…"
+msgstr "Preparando la factura y WhatsApp…"
+
+msgid "Preparing…"
+msgstr "Preparando…"
+
+msgid "Preview"
+msgstr "Vista previa"
+
+msgid "Preview a document"
+msgstr "Previsualizar un documento"
+
+msgid "Preview an existing invoice. The preview does not change orders or send anything."
+msgstr "Previsualiza una factura existente. La previsualización no modifica pedidos ni realiza envíos."
+
+msgid "Preview invoice"
+msgstr "Previsualizar factura"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Print and document actions"
+msgstr "Acciones de impresión y documentos"
+
+msgid "Printing in VitePOS"
+msgstr "Impresión en VitePOS"
+
+msgid "Privacy by design"
+msgstr "Privacidad por diseño"
+
+msgid "Pro updates"
+msgstr "Actualizaciones Pro"
+
+msgid "Processes an existing order. In test mode it creates a real record on the AEAT test portal."
+msgstr "Procesa un pedido existente. En pruebas genera un registro real contra el portal de pruebas AEAT."
+
+msgid "Producer"
+msgstr "Productor"
+
+msgid "Producer tax ID"
+msgstr "NIF del productor"
+
+msgid "Production (locked in this release candidate)"
+msgstr "Producción (bloqueada en esta RC)"
+
+msgid "Products and free-text lines"
+msgstr "Productos y conceptos libres"
+
+msgid "Protected future activation"
+msgstr "Activación futura protegida"
+
+msgid "Provider"
+msgstr "Proveedor"
+
+msgid "Quick actions"
+msgstr "Acciones rápidas"
+
+msgid "Readiness"
+msgstr "Preparación"
+
+msgid "Readiness status"
+msgstr "Estado de preparación"
+
+msgid "Ready"
+msgstr "Preparado"
+
+msgid "Ready to use"
+msgstr "Listos para usar"
+
+msgid "Reason"
+msgstr "Motivo"
+
+msgid "Reason for the correction"
+msgstr "Motivo de la rectificación"
+
+msgid "Reason:"
+msgstr "Motivo:"
+
+msgid "Recent records"
+msgstr "Registros recientes"
+
+msgid "Recently accepted"
+msgstr "Aceptados recientes"
+
+msgid "Recipient"
+msgstr "Destinatario"
+
+msgid "Records are sent to the test portal. This release candidate keeps production locked by build until real QA is complete and the final responsible declaration of this version is published."
+msgstr "Los registros se remiten al portal de pruebas. Esta RC mantiene producción bloqueada por build hasta completar QA real y publicar la declaración responsable definitiva de esta versión."
+
+msgid "Refresh the permalinks and check for possible REST API blocks if the affected feature fails."
+msgstr "Recarga enlaces permanentes y revisa posibles bloqueos de la REST API si la función afectada falla."
+
+msgid "Refund #%1$d: %2$s"
+msgstr "Reembolso #%1$d: %2$s"
+
+msgid "Registered"
+msgstr "Registrada"
+
+msgid "Related settings"
+msgstr "Configuración relacionada"
+
+msgid "Reprint"
+msgstr "Reimprimir"
+
+msgid "Resend email"
+msgstr "Reenviar email"
+
+msgid "Resend invoice by email"
+msgstr "Reenviar factura por email"
+
+msgid "Responsible declaration"
+msgstr "Declaración responsable"
+
+msgid "Restart numbering every year"
+msgstr "Reiniciar numeración cada año"
+
+msgid "Results"
+msgstr "Resultados"
+
+msgid "Retry"
+msgstr "Reintentar"
+
+msgid "Review"
+msgstr "Revisar"
+
+msgid "Review documents"
+msgstr "Revisar documentos"
+
+msgid "Review documents and deliveries."
+msgstr "Revisa documentos y entregas."
+
+msgid "Review permissions"
+msgstr "Revisar permisos"
+
+msgid "Review permissions and diagnostics"
+msgstr "Revisar permisos y diagnóstico"
+
+msgid "Review plugins"
+msgstr "Revisar plugins"
+
+msgid "Review the Documents options and the links to integrations."
+msgstr "Revisa las opciones propias de Documents y los accesos a integraciones."
+
+msgid "Review the sender and the WooCommerce email transport before the first resend."
+msgstr "Revisa el remitente y el transporte de correo de WooCommerce antes del primer reenvío."
+
+msgid "Review users"
+msgstr "Revisar usuarios"
+
+msgid "Routes"
+msgstr "Rutas"
+
+msgid "Run a safe test"
+msgstr "Realizar una prueba segura"
+
+msgid "Safe settings"
+msgstr "Configuración segura"
+
+msgid "Save certificate"
+msgstr "Guardar certificado"
+
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+msgid "Save settings"
+msgstr "Guardar configuración"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "Searching by name and email only exists on this screen, protected by WooCommerce permissions. It is never exposed in the customer portal."
+msgstr "La búsqueda por nombre y email solo existe en esta pantalla protegida por permisos de WooCommerce. Nunca se expone en el portal del cliente."
+
+msgid "See general system information."
+msgstr "Consulta información general del sistema."
+
+msgid "See the digitalizat360-pos-toolkit source in WooCommerce."
+msgstr "Consulta la fuente digitalizat360-pos-toolkit en WooCommerce."
+
+msgid "Select"
+msgstr "Seleccionar"
+
+msgid "Select an available channel."
+msgstr "Selecciona un canal disponible."
+
+msgid "Select at least one invoice."
+msgstr "Selecciona al menos una factura."
+
+msgid "Select the customer's master profile. The details will be copied into the document and frozen in the invoice."
+msgstr "Selecciona la ficha maestra del cliente. Los datos se copiarán al documento y quedarán congelados en la factura."
+
+msgid "Send"
+msgstr "Enviar"
+
+msgid "Send invoice"
+msgstr "Enviar factura"
+
+msgid "Send the invoice as an attachment."
+msgstr "Enviar la factura como archivo adjunto."
+
+msgid "Sending the document…"
+msgstr "Enviando el documento…"
+
+msgid "Sending…"
+msgstr "Enviando…"
+
+msgid "Separate series for refunds. Manual issuing is the recommended mode."
+msgstr "Serie independiente para devoluciones. La emisión manual es el modo recomendado."
+
+msgid "Set only the options that belong to Documents and reach the systems that keep their own settings from a single place."
+msgstr "Configura únicamente las opciones propias de Documents y accede desde un único lugar a los sistemas que siguen siendo autoridad de su configuración."
+
+msgid "Set up WhatsApp"
+msgstr "Configurar WhatsApp"
+
+msgid "Set up documents"
+msgstr "Configurar documentos"
+
+msgid "Set up email"
+msgstr "Configurar Email"
+
+msgid "Set up verifiable submission to the AEAT without changing the WooCommerce order flow."
+msgstr "Configura la remisión verificable a la AEAT sin alterar el flujo de pedidos de WooCommerce."
+
+msgid "Sets the initial behavior of the resend dialog. The SMTP transport remains WordPress's responsibility."
+msgstr "Define el comportamiento inicial del diálogo de reenvío. El transporte SMTP continúa siendo responsabilidad de WordPress."
+
+msgid "Settings"
+msgstr "Configuración"
+
+msgid "Settings Center"
+msgstr "Centro de Configuración"
+
+msgid "Settings saved successfully."
+msgstr "Configuración guardada correctamente."
+
+msgid "Settings saved."
+msgstr "Configuración guardada."
+
+msgid "Setup incomplete"
+msgstr "Configuración incompleta"
+
+msgid "Signature types"
+msgstr "Tipos de firma"
+
+msgid "Simplified invoice limit"
+msgstr "Límite simplificada"
+
+msgid "Simplified invoice prefix"
+msgstr "Prefijo factura simplificada"
+
+msgid "Single document engine used by the Documents actions."
+msgstr "Motor documental único utilizado por las acciones de Documents."
+
+msgid "Single site"
+msgstr "Sitio individual"
+
+msgid "Sort"
+msgstr "Ordenar"
+
+msgid "Starting number"
+msgstr "Número inicial"
+
+msgid "State fiscal integration planned for a future update."
+msgstr "Integración fiscal estatal prevista para una actualización futura."
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "Status of the territorial TicketBAI architecture."
+msgstr "Estado de la arquitectura territorial de TicketBAI."
+
+msgid "Status taken directly from the Diagnostics Center to avoid duplicate checks."
+msgstr "Estado reutilizado directamente desde el Centro de Diagnóstico para evitar comprobaciones duplicadas."
+
+msgid "Statuses"
+msgstr "Estados"
+
+msgid "Summary"
+msgstr "Resumen"
+
+msgid "System ID"
+msgstr "ID sistema"
+
+msgid "System name"
+msgstr "Nombre del sistema"
+
+msgid "System ready"
+msgstr "Sistema preparado"
+
+msgid "TEST"
+msgstr "PRUEBAS"
+
+msgid "Tax ID"
+msgstr "NIF"
+
+msgid "Tax base"
+msgstr "Base imponible"
+
+msgid "Taxpayer legal name"
+msgstr "Razón social del obligado"
+
+msgid "Taxpayer tax ID"
+msgstr "NIF del obligado"
+
+msgid "Taxpayer, producer and invoicing mode details."
+msgstr "Datos del obligado, productor y modo de facturación."
+
+msgid "Technical setup complete"
+msgstr "Configuración técnica completa"
+
+msgid "Territorial integration planned for Álava, Bizkaia and Gipuzkoa in a future update."
+msgstr "Integración territorial prevista para Álava, Bizkaia y Gipuzkoa en una actualización futura."
+
+msgid "Territories considered"
+msgstr "Territorios contemplados"
+
+msgid "Thank you for your purchase."
+msgstr "Gracias por tu compra."
+
+msgid "That country uses several prefixes. Enter the phone number with the international prefix."
+msgstr "Ese país utiliza varios prefijos. Introduce el teléfono con prefijo internacional."
+
+msgid "That email belongs to another user."
+msgstr "Ese email pertenece a otro usuario."
+
+msgid "That username already exists."
+msgstr "Ese nombre de usuario ya existe."
+
+msgid "The Diagnostics Center and the document administration tools require manage_woocommerce."
+msgstr "El Centro de Diagnóstico y las herramientas documentales administrativas requieren manage_woocommerce."
+
+msgid "The Document Center could not be loaded."
+msgstr "No se ha podido cargar el Centro Documental."
+
+msgid "The Document Center could not be queried."
+msgstr "No se ha podido consultar el Centro Documental."
+
+msgid "The Document Center is not available."
+msgstr "El Centro documental no está disponible."
+
+msgid "The Excel file could not be created."
+msgstr "No se pudo crear el archivo Excel."
+
+msgid "The PDF document is included as an attachment in this email."
+msgstr "El documento PDF se incluye como archivo adjunto en este correo."
+
+msgid "The PDF invoice could not be generated for this order."
+msgstr "No se ha podido generar la factura PDF para este pedido."
+
+msgid "The PDF invoice could not be generated."
+msgstr "No se ha podido generar la factura PDF."
+
+msgid "The PDF invoice could not be opened."
+msgstr "No se ha podido abrir la factura PDF."
+
+msgid "The PDF invoice could not be prepared."
+msgstr "No se ha podido preparar la factura PDF."
+
+msgid "The PDF invoice could not be retrieved."
+msgstr "No se ha podido obtener la factura PDF."
+
+msgid "The PDF will be sent to %s. Check the preview first."
+msgstr "Se enviará el PDF a %s. Comprueba antes la previsualización."
+
+msgid "The PDF will open so you can print it again."
+msgstr "Se abrirá el PDF para imprimirlo de nuevo."
+
+msgid "The PHP ZIP extension is not available."
+msgstr "La extensión ZIP de PHP no está disponible."
+
+msgid "The SMTP plugin is active. Real authentication must be checked with its test email."
+msgstr "El plugin SMTP está activo. La autenticación real debe validarse con su prueba de correo."
+
+msgid "The VitePOS REST settings were not found."
+msgstr "No se ha encontrado la configuración REST de VitePOS."
+
+msgid "The VitePOS order could not be identified."
+msgstr "No se ha podido identificar el pedido de VitePOS."
+
+msgid "The WhatsApp conversation could not be prepared."
+msgstr "No se ha podido preparar la conversación de WhatsApp."
+
+msgid "The WhatsApp message could not be prepared."
+msgstr "No se ha podido preparar el mensaje de WhatsApp."
+
+msgid "The WhatsApp phone number could not be determined."
+msgstr "No se ha podido resolver el teléfono de WhatsApp."
+
+msgid "The WhatsApp template could not be loaded."
+msgstr "No se ha podido cargar la plantilla de WhatsApp."
+
+msgid "The WhatsApp template is empty."
+msgstr "La plantilla de WhatsApp está vacía."
+
+msgid "The WhatsApp template was not found."
+msgstr "No se ha encontrado la plantilla de WhatsApp."
+
+msgid "The WooCommerce API is available."
+msgstr "La API de WooCommerce está disponible."
+
+msgid "The WooCommerce email system is not available."
+msgstr "El sistema de correo de WooCommerce no está disponible."
+
+msgid "The WordPress HTTP API is not available."
+msgstr "La API HTTP de WordPress no está disponible."
+
+msgid "The amount exceeds the limit set for simplified invoices."
+msgstr "El importe supera el límite configurado para factura simplificada."
+
+msgid "The automatic retry limit has been reached. Check the connection and retry manually."
+msgstr "Se ha alcanzado el límite de reintentos automáticos. Revise la conectividad y reintente manualmente."
+
+msgid "The bridge accepts POS/cashier permissions and WooCommerce administrative permissions."
+msgstr "El bridge admite los permisos POS/cashier y los permisos administrativos de WooCommerce."
+
+msgid "The cashier can untick it and enter another recipient when needed."
+msgstr "El dependiente podrá desmarcarlo e introducir otro destinatario cuando sea necesario."
+
+msgid "The combination of source and document is not available."
+msgstr "La combinación de fuente y documento no está disponible."
+
+msgid "The compatible PDF provider is detected. Review an invoice from the Document Center."
+msgstr "El proveedor PDF compatible está detectado. Revisa una factura desde el Centro Documental."
+
+msgid "The country prefix could not be determined. Enter the phone number with the international prefix."
+msgstr "No se ha podido determinar el prefijo del país. Introduce el teléfono con prefijo internacional."
+
+msgid "The credit note PDF could not be read."
+msgstr "No se pudo leer el PDF rectificativo."
+
+msgid "The customer profile could not be loaded."
+msgstr "No se ha podido cargar la ficha del cliente."
+
+msgid "The delivery could not be completed."
+msgstr "No se ha podido completar la entrega."
+
+msgid "The delivery request is not valid."
+msgstr "La solicitud de entrega no es válida."
+
+msgid "The document action could not be completed."
+msgstr "No se ha podido completar la acción documental."
+
+msgid "The document administration interface is loaded."
+msgstr "La interfaz administrativa documental está cargada."
+
+msgid "The document file is not available."
+msgstr "El archivo documental no está disponible."
+
+msgid "The document is not available for this order."
+msgstr "El documento no está disponible para este pedido."
+
+msgid "The document request is not valid."
+msgstr "La solicitud documental no es válida."
+
+msgid "The email content could not be prepared."
+msgstr "No se ha podido preparar el contenido del correo."
+
+msgid "The email could not be sent: %s"
+msgstr "No se pudo enviar el correo: %s"
+
+msgid "The email recipient could not be determined."
+msgstr "No se ha podido resolver el destinatario del correo."
+
+msgid "The email recipient is not valid."
+msgstr "El destinatario del correo no es válido."
+
+msgid "The email saved in the order will be used."
+msgstr "Se utilizará el email guardado en el pedido."
+
+msgid "The email system rejected the message without giving a reason. Check the WP Mail SMTP settings."
+msgstr "El sistema de correo ha rechazado el envío sin indicar el motivo. Comprueba la configuración de WP Mail SMTP."
+
+msgid "The email system rejected the message."
+msgstr "El sistema de correo ha rechazado el envío."
+
+msgid "The email template was not found."
+msgstr "No se ha encontrado la plantilla del correo."
+
+msgid "The expected REST route is registered."
+msgstr "La ruta REST esperada está registrada."
+
+msgid "The fiscal content is immutable; only its submission status changes."
+msgstr "El contenido fiscal es inmutable; solo cambia su estado de remisión."
+
+msgid "The full invoice could not be initialized."
+msgstr "No se ha podido inicializar la factura ordinaria."
+
+msgid "The given customer does not exist."
+msgstr "El cliente indicado no existe."
+
+msgid "The installation did not finish. Try from Plugins → Add New."
+msgstr "La instalación no terminó. Inténtalo desde Plugins → Añadir nuevo."
+
+msgid "The international prefix could not be determined. Type it manually."
+msgstr "No se ha podido determinar el prefijo internacional. Escríbelo manualmente."
+
+msgid "The invoice PDF file could not be prepared."
+msgstr "No se ha podido preparar el archivo PDF de la factura."
+
+msgid "The invoice PDF file is not available to attach to the email."
+msgstr "El archivo PDF de la factura no está disponible para adjuntarlo al correo."
+
+msgid "The invoice and the conversation will open. WhatsApp does not allow attaching the PDF automatically: drag or select it and press send."
+msgstr "Se abrirán la factura y la conversación. WhatsApp no permite adjuntar el PDF automáticamente: arrástralo o selecciónalo y pulsa enviar."
+
+msgid "The invoice could not be sent again."
+msgstr "No se ha podido reenviar la factura."
+
+msgid "The invoice does not have a fiscal number and date yet."
+msgstr "La factura no dispone todavía de número y fecha fiscales."
+
+msgid "The invoice for the order could not be created."
+msgstr "No se ha podido crear la factura del pedido."
+
+msgid "The invoice identity could not be resolved."
+msgstr "No se ha podido resolver la identidad de la factura."
+
+msgid "The invoice link for WhatsApp could not be prepared."
+msgstr "No se ha podido preparar el enlace de la factura para WhatsApp."
+
+msgid "The number shown is the official invoice number; the internal order number is kept only as a technical reference."
+msgstr "El número mostrado es el número oficial de factura; el número de pedido interno se conserva solo como referencia técnica."
+
+msgid "The official PDF invoice provider responds correctly."
+msgstr "El proveedor oficial de facturas PDF responde correctamente."
+
+msgid "The official PDF will be attached through the WooCommerce email system."
+msgstr "El PDF oficial se adjuntará mediante el sistema de correo de WooCommerce."
+
+msgid "The official WhatsApp link could not be created."
+msgstr "No se ha podido crear el enlace oficial de WhatsApp."
+
+msgid "The order could not be created."
+msgstr "No se ha podido crear el pedido."
+
+msgid "The order could not be identified."
+msgstr "No se ha podido identificar el pedido."
+
+msgid "The order has no phone number. Enter it in international format."
+msgstr "El pedido no tiene teléfono. Introduce el número en formato internacional."
+
+msgid "The order has no saved email. Enter a recipient."
+msgstr "El pedido no tiene un email guardado. Introduce un destinatario."
+
+msgid "The order is not marked as a full invoice and simplified invoices are not enabled."
+msgstr "El pedido no está marcado como factura ordinaria y la factura simplificada no está habilitada."
+
+msgid "The order is not valid."
+msgstr "El pedido no es válido."
+
+msgid "The order was not found."
+msgstr "No se ha encontrado el pedido."
+
+msgid "The phone number contains invalid characters."
+msgstr "El número de teléfono contiene caracteres no válidos."
+
+msgid "The phone number saved in the order will be used."
+msgstr "Se utilizará el teléfono guardado en el pedido."
+
+msgid "The preview cannot be prepared."
+msgstr "No se puede preparar la vista previa."
+
+msgid "The preview does not assign a number. Go back to the order to issue it."
+msgstr "La vista previa no asigna número. Vuelve al pedido para emitirla."
+
+msgid "The public WooCommerce utility to check HPOS is not available."
+msgstr "La utilidad pública de WooCommerce para consultar HPOS no está disponible."
+
+msgid "The record belongs to an AEAT environment different from the one currently configured."
+msgstr "El registro pertenece a un entorno AEAT distinto del configurado actualmente."
+
+msgid "The record belongs to an AEAT environment different from the one currently configured. Switch to the original environment before retrying."
+msgstr "El registro pertenece a un entorno AEAT distinto del configurado actualmente. Cambie al entorno original antes de reintentar."
+
+msgid "The request could not be completed."
+msgstr "No se ha podido completar la solicitud."
+
+msgid "The request took too long. Please try again."
+msgstr "La solicitud ha tardado demasiado. Inténtalo de nuevo."
+
+msgid "The requested document action is not available."
+msgstr "La acción documental solicitada no está disponible."
+
+msgid "The requested document is not available."
+msgstr "El documento solicitado no está disponible."
+
+msgid "The requested document source is not available."
+msgstr "La fuente documental solicitada no está disponible."
+
+msgid "The requested document type is not available."
+msgstr "El tipo de documento solicitado no está disponible."
+
+msgid "The requested order is not valid."
+msgstr "El pedido solicitado no es válido."
+
+msgid "The required email API is not available."
+msgstr "No está disponible la API de correo necesaria."
+
+msgid "The route registry could not be inspected in this request."
+msgstr "No se ha podido inspeccionar el registro de rutas en esta petición."
+
+msgid "The same date will be used for the transaction and the issue. Numbering still belongs to the PDF provider."
+msgstr "Se utilizará la misma fecha para la operación y la expedición. La numeración sigue perteneciendo al proveedor PDF."
+
+msgid "The taxpayer tax ID has changed: the invoice belongs to another issuer and cannot be resent with this tax ID."
+msgstr "El NIF del obligado ha cambiado: la factura pertenece a otro emisor y no puede reenviarse con este NIF."
+
+msgid "The temporary file could not be prepared."
+msgstr "No se pudo preparar el archivo temporal."
+
+msgid "There are errors that may affect D360 POS Documents. Review the cards marked in red first."
+msgstr "Hay errores que pueden afectar a D360 POS Documents. Revisa primero las tarjetas marcadas en rojo."
+
+msgid "There are no native WooCommerce refunds. If VitePOS only printed a return ticket, the refund linked to the order must be created or found first."
+msgstr "No existen reembolsos nativos de WooCommerce. Si VitePOS solo imprimió un ticket de devolución, debe crearse o localizarse primero el reembolso enlazado al pedido."
+
+msgid "There are no records yet."
+msgstr "Todavía no hay registros."
+
+msgid "There is no VERI*FACTU record for this order."
+msgstr "No existe un registro VERI*FACTU para este pedido."
+
+msgid "These checks run inside WordPress. There is no telemetry, no automatic external connection and no commercial provider."
+msgstr "Estas comprobaciones se realizan en WordPress. No hay telemetría, conexiones externas automáticas ni proveedor comercial."
+
+msgid "They do not block the sale"
+msgstr "No bloquean la venta"
+
+msgid "This integration is not active in the current version. It does not generate fiscal records, does not sign documents and does not send anything to any tax authority."
+msgstr "Esta integración no está activa en la versión actual. No genera registros fiscales, no firma documentos y no realiza envíos a ninguna administración."
+
+msgid "This order already has a VERI*FACTU simplified invoice. Issuing a replacement full invoice afterwards is not supported in this version and has been blocked to avoid a fiscal inconsistency."
+msgstr "Este pedido ya tiene una factura simplificada VERI*FACTU. La emisión posterior de una factura completa sustitutiva no está soportada en esta versión y se ha bloqueado para evitar una inconsistencia fiscal."
+
+msgid "This version does not generate, sign or send TicketBAI files and does not add an identifier or QR code. This screen is for information only."
+msgstr "Esta versión no genera, firma ni remite ficheros TicketBAI y tampoco incorpora identificador o QR. La pantalla es exclusivamente informativa."
+
+msgid "To"
+msgstr "Hasta"
+
+msgid "Transaction and invoice date"
+msgstr "Fecha de operación y factura"
+
+msgid "Try other filters or check that there are orders in WooCommerce."
+msgstr "Prueba con otros filtros o revisa que existan pedidos en WooCommerce."
+
+msgid "Turn it off if a theme or a future VitePOS version causes a visual conflict. The actions will keep working."
+msgstr "Desactívalo si un tema o una versión futura de VitePOS presenta un conflicto visual. Las acciones seguirán funcionando."
+
+msgid "Type the name or SKU of a product to see its current price and VAT and fill in the line. You can also enter a free-text line."
+msgstr "Escribe el nombre o SKU de un producto para ver el precio e IVA actuales y rellenar la línea. También puedes introducir un concepto libre."
+
+msgid "Unknown user"
+msgstr "Usuario desconocido"
+
+msgid "Uploads directory"
+msgstr "Directorio de uploads"
+
+msgid "Use by several taxpayers"
+msgstr "Uso por varios obligados tributarios"
+
+msgid "Use the customer's email"
+msgstr "Utilizar el email del cliente"
+
+msgid "Use the email saved in the order"
+msgstr "Usar el email guardado en el pedido"
+
+msgid "Use the order email by default"
+msgstr "Usar el email del pedido por defecto"
+
+msgid "Use the order's phone number"
+msgstr "Utilizar el teléfono del pedido"
+
+msgid "Useful temporarily for support; avoid keeping visible debugging on in production."
+msgstr "Útil temporalmente para soporte; evita mantener depuración visible en producción."
+
+msgid "Usual setting for a production site."
+msgstr "Configuración habitual para un sitio de producción."
+
+msgid "VAT"
+msgstr "IVA"
+
+msgid "VERI*FACTU data"
+msgstr "Datos VERI*FACTU"
+
+msgid "VERI*FACTU is not available in this version yet. The manufacturer's responsible declaration will be published with the version that includes it, after validating it with the AEAT."
+msgstr "VERI*FACTU todavía no está disponible en esta versión. La declaración responsable del fabricante se publicará con la versión que lo incluya, después de validarla con la AEAT."
+
+msgid "VERI*FACTU is not enabled."
+msgstr "VERI*FACTU no está activado."
+
+msgid "VERI*FACTU needs PDF Invoices & Packing Slips to resolve the full invoice numbering."
+msgstr "VERI*FACTU necesita PDF Invoices & Packing Slips para resolver la numeración de factura ordinaria."
+
+msgid "VERI*FACTU needs the WordPress cURL transport with client certificate support."
+msgstr "VERI*FACTU necesita el transporte cURL de WordPress con soporte de certificado cliente."
+
+msgid "Version"
+msgstr "Versión"
+
+msgid "View"
+msgstr "Ver"
+
+msgid "View PDF invoice"
+msgstr "Ver factura PDF"
+
+msgid "View logs"
+msgstr "Ver logs"
+
+msgid "View plugins"
+msgstr "Ver plugins"
+
+msgid "View the signed declaration (PDF)"
+msgstr "Ver la declaración firmada (PDF)"
+
+msgid "Visible orders"
+msgstr "Pedidos visibles"
+
+msgid "VitePOS detected. Document actions can be added to the point of sale."
+msgstr "VitePOS detectado. Los accesos documentales pueden integrarse en el TPV."
+
+msgid "Warning"
+msgstr "Aviso"
+
+msgid "Warnings"
+msgstr "Avisos"
+
+msgid "We recommend leaving it off and reviewing before issuing."
+msgstr "Se recomienda dejarlo desactivado y revisar antes de emitir."
+
+msgid "WhatsApp phone"
+msgstr "Teléfono de WhatsApp"
+
+msgid "With email"
+msgstr "Con email"
+
+msgid "With errors"
+msgstr "Con error"
+
+msgid "WooCommerce and WordPress can hand messages to the configured transport."
+msgstr "WooCommerce y WordPress pueden entregar mensajes al transporte configurado."
+
+msgid "WooCommerce can be used without VitePOS; install VitePOS if you need access from the point of sale."
+msgstr "WooCommerce puede usarse sin VitePOS; instala VitePOS si necesitas acceso desde el TPV."
+
+msgid "WooCommerce could not process the email."
+msgstr "WooCommerce no ha podido procesar el correo."
+
+msgid "WooCommerce is available and Documents declares HPOS compatibility."
+msgstr "WooCommerce está disponible y Documents declara compatibilidad con HPOS."
+
+msgid "WooCommerce is not available to query orders."
+msgstr "WooCommerce no está disponible para consultar pedidos."
+
+msgid "WooCommerce is required to use D360 POS Documents."
+msgstr "WooCommerce es necesario para utilizar D360 POS Documents."
+
+msgid "WooCommerce logger"
+msgstr "Logger de WooCommerce"
+
+msgid "WooCommerce logs"
+msgstr "Registros de WooCommerce"
+
+msgid "WooCommerce permission"
+msgstr "Permiso WooCommerce"
+
+msgid "WooCommerce status"
+msgstr "Estado de WooCommerce"
+
+msgid "WooCommerce uses High Performance Order Storage."
+msgstr "WooCommerce utiliza High Performance Order Storage."
+
+msgid "WooCommerce, VitePOS, PDF Invoices, SMTP and the fiscal integrations keep their own settings. Documents links to them and checks them, but does not duplicate their settings."
+msgstr "WooCommerce, VitePOS, PDF Invoices, SMTP y las integraciones fiscales conservan sus propios ajustes. Documents los enlaza y diagnostica, pero no duplica su configuración."
+
+msgid "WooCommerce, VitePOS, PDF invoices and the rest of the document features keep working as usual."
+msgstr "WooCommerce, VitePOS, las facturas PDF y el resto de funciones documentales continúan funcionando con normalidad."
+
+msgid "WordPress API not available."
+msgstr "API de WordPress no disponible."
+
+msgid "WordPress debugging"
+msgstr "Depuración WordPress"
+
+msgid "WordPress did not provide the uploads directory information."
+msgstr "WordPress no ha expuesto la información del directorio de uploads."
+
+msgid "Works only as VERI*FACTU"
+msgstr "Solo funciona como VERI*FACTU"
+
+msgid "Worth reviewing"
+msgstr "Conviene revisar"
+
+msgid "Writable"
+msgstr "Escribible"
+
+msgid "Write access is checked without showing internal server paths."
+msgstr "Se comprueba capacidad de escritura sin mostrar rutas internas del servidor."
+
+msgid "Yes, send now"
+msgstr "Sí, enviar ahora"
+
+msgid "You are not allowed to access these reports."
+msgstr "No tienes permisos para acceder a estos informes."
+
+msgid "You are not allowed to access this document."
+msgstr "No tienes permisos para acceder a este documento."
+
+msgid "You are not allowed to access this screen."
+msgstr "No tienes permisos para acceder a esta pantalla."
+
+msgid "You are not allowed to change these settings."
+msgstr "No tienes permisos para modificar esta configuración."
+
+msgid "You are not allowed to perform this operation."
+msgstr "No tienes permisos para esta operación."
+
+msgid "Your account cannot install plugins. Ask the site administrator to click this button."
+msgstr "Tu cuenta no puede instalar plugins. Pide a la persona administradora que pulse este botón."
+
+msgid "Your current operations do not change"
+msgstr "Tu operativa actual no cambia"
+
+msgid "Your invoice"
+msgstr "Tu factura"
+
+msgid "check in PDF Invoices & Packing Slips that the next number of the ordinary series is 0295F26. Then enter and issue the transactions from the oldest to the most recent."
+msgstr "comprueba en PDF Invoices & Packing Slips que el siguiente número de la serie ordinaria es 0295F26. Después introduce y emite las operaciones de la más antigua a la más reciente."
+
+msgid "complete the guided setup."
+msgstr "completa la puesta en marcha guiada."
+
+msgid "customer"
+msgstr "cliente"
+
+msgid "customer@example.com"
+msgstr "cliente@ejemplo.com"
+
+msgid "internal order #%d created."
+msgstr "pedido interno #%d creado."
+
+msgid "invoice"
+msgstr "factura"
+
+msgid "the free engine that creates the invoice PDFs is missing. It is installed and set up automatically."
+msgstr "falta el motor gratuito que crea los PDF de las facturas. Se instala y se configura solo."
+
+msgid "vitePosBase was not found."
+msgstr "No se encontró vitePosBase."
+
+msgid "%d invoice"
+msgid_plural "%d invoices"
+msgstr[0] "%d factura"
+msgstr[1] "%d facturas"
+
+msgid "The old Digitalizat360 POS Toolkit is still active. D360 POS Documents replaces it and uses the same invoices, series and settings, so running both at the same time can cause conflicts. Please deactivate the old Toolkit: no data will be deleted."
+msgstr "El antiguo Digitalizat360 POS Toolkit sigue activo. D360 POS Documents lo sustituye y usa las mismas facturas, series y ajustes, así que tener los dos activos a la vez puede causar conflictos. Desactiva el antiguo Toolkit: no se borrará ningún dato."
+
+msgid "Go to Plugins"
+msgstr "Ir a Plugins"
+
+msgid "Invoicing system producer"
+msgstr "Productor del sistema de facturación"
+
+msgid "Fixed details of the software manufacturer, as stated in its responsible declaration. They cannot be changed."
+msgstr "Datos fijos del fabricante del programa, tal como figuran en su declaración responsable. No se pueden modificar."
+
+msgid "See the responsible declaration"
+msgstr "Ver la declaración responsable"
